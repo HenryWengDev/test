@@ -1,0 +1,4 @@
+---
+- name: search list
+  file:
+  path: /tmp
