@@ -1,2 +1,1 @@
-# my first projec
-update to date
+# my first project
