@@ -11,3 +11,5 @@ gpgcheck=0' > /etc/yum.repos.d/yum.repo
 yum clean all &> /dev/null
 echo yum is ready
 yum repolist | grep repolist
+
+test test
